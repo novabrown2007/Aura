@@ -43,3 +43,6 @@ htmlcov/
 # OS-generated files
 .DS_Store
 Thumbs.db
+
+# Application data and runtime files
+data/
