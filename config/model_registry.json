@@ -1,0 +1,90 @@
+
+{
+    "version": 1,
+    "models": [
+        {
+            "id": "general",
+            "name": "General Intelligence",
+            "role": "general",
+            "model": "qwen3.5:4b",
+            "provider": "ollama",
+            "enabled": true,
+            "model_type": "chat",
+            "tier": "standard",
+            "options": {},
+            "description": "Primary conversational and general-purpose intelligence."
+        },
+        {
+            "id": "reasoning",
+            "name": "Deep Reasoning",
+            "role": "reasoning",
+            "model": null,
+            "provider": "ollama",
+            "enabled": false,
+            "model_type": "chat",
+            "tier": "reasoning",
+            "options": {},
+            "description": "Dedicated model for complex reasoning and problem-solving. Model size has not yet been selected."
+        },
+        {
+            "id": "coding",
+            "name": "Standard Coding",
+            "role": "coding",
+            "model": "qwen2.5-coder:3b",
+            "provider": "ollama",
+            "enabled": true,
+            "model_type": "chat",
+            "tier": "standard",
+            "options": {},
+            "description": "Default programming and software development assistance."
+        },
+        {
+            "id": "coding_turbo",
+            "name": "Advanced Coding",
+            "role": "coding_turbo",
+            "model": null,
+            "provider": "ollama",
+            "enabled": false,
+            "model_type": "chat",
+            "tier": "turbo",
+            "options": {},
+            "description": "Advanced coding mode with a yet-to-be-selected Qwen3-Coder variant."
+        },
+        {
+            "id": "vision",
+            "name": "Image Recognition",
+            "role": "vision",
+            "model": "gemma4:e4b",
+            "provider": "ollama",
+            "enabled": true,
+            "model_type": "chat",
+            "tier": "specialized",
+            "options": {},
+            "description": "Visual understanding and image recognition."
+        },
+        {
+            "id": "embeddings",
+            "name": "Semantic Memory Embeddings",
+            "role": "embeddings",
+            "model": "embeddinggemma:300m",
+            "provider": "ollama",
+            "enabled": true,
+            "model_type": "embedding",
+            "tier": "specialized",
+            "options": {},
+            "description": "Converts information into embeddings for semantic memory and retrieval."
+        },
+        {
+            "id": "routing",
+            "name": "Intent Detection and Routing",
+            "role": "routing",
+            "model": "qwen3:1.7b",
+            "provider": "ollama",
+            "enabled": true,
+            "model_type": "chat",
+            "tier": "specialized",
+            "options": {},
+            "description": "Identifies user intent and helps determine which specialized model should handle a request."
+        }
+    ]
+}
