@@ -1,0 +1,9 @@
+
+{
+    "app_name": "Aura",
+    "environment": "development",
+    "log_level": "INFO",
+    "data_dir": "data",
+    "logs_dir": "data/logs",
+    "ollama_base_url": "http://localhost:11434"
+}
