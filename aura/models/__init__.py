@@ -1,7 +1,6 @@
 
 """Aura model infrastructure."""
 
-# Model registry
 from aura.models.registry import (
     InvalidModelConfigurationError,
     ModelAvailability,
@@ -11,7 +10,15 @@ from aura.models.registry import (
     ModelRegistryError,
 )
 
-# Inference infrastructure
+from aura.models.manager import (
+    ManagedModelStatus,
+    ModelManager,
+    ModelManagerError,
+    ModelNotReadyError,
+    ProviderNotRegisteredError,
+    ProviderStatus,
+)
+
 from aura.models.inference import (
     ChatMessage,
     ChatResponse,
@@ -31,6 +38,14 @@ __all__ = [
     "ModelNotFoundError",
     "ModelRegistry",
     "ModelRegistryError",
+
+    # Manager
+    "ManagedModelStatus",
+    "ModelManager",
+    "ModelManagerError",
+    "ModelNotReadyError",
+    "ProviderNotRegisteredError",
+    "ProviderStatus",
 
     # Inference
     "ChatMessage",
