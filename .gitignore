@@ -1,0 +1,45 @@
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Downloaded external libraries and dependencies
+site-packages/
+Lib/site-packages/
+lib/python*/site-packages/
+
+# Model weights and downloaded models
+models/
+*.gguf
+*.safetensors
+*.pt
+*.pth
+*.onnx
+
+# IDE files
+.idea/
+
+# Build and distribution files
+build/
+dist/
+*.spec
+
+# Test and coverage files
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
